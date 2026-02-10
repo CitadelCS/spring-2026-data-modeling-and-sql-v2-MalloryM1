@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS csci601.checklists (
     is_completed BOOLEAN NOT NULL DEFAULT FALSE,
     PRIMARY KEY (todo_id , task_id),
     FOREIGN KEY (task_id)
-        REFERENCES tasks (task_id)
+        REFERENCES csci601.tasks (task_id)
         ON UPDATE RESTRICT ON DELETE CASCADE
 );
 
